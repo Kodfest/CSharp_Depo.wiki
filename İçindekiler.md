@@ -14,3 +14,10 @@
 
   > Quiz 1 : [Link](https://github.com/Kodfest/CSharp_Depo/tree/master/Quiz_1)
 
+* Loop - DoWhile > [Link](https://github.com/Kodfest/CSharp_Depo/tree/master/DoWhile)
+
+* Array > [Link](https://github.com/Kodfest/CSharp_Depo/tree/master/Array)
+
+* List > [Link](https://github.com/Kodfest/CSharp_Depo/tree/master/List)
+
+* TryCatch > [Link](https://github.com/Kodfest/CSharp_Depo/tree/master/TryCatch)
