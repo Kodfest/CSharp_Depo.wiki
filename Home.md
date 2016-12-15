@@ -1,6 +1,6 @@
 Merhabalar,
 
-C# programlama dilini öğrenmek için adım adım oluşturulmuş örneklerin yer aldığı depodur. Örneklerin içinde zaman zaman yorum satırları ile açıklamalar yapılmıştır. Anlaşılmayan noktalarda tarafımızla iletişime geçip soru sorabilirsiniz.
+CSharp_Depo, C# programlama dilini öğrenmek için adım adım oluşturulmuş örneklerin yer aldığı depodur. Örneklerin içinde zaman zaman yorum satırları ile açıklamalar yapılmıştır. Anlaşılmayan noktalarda tarafımızla iletişime geçip soru sorabilirsiniz.
 
 Temel programlama örnekleri **Console Application** üzerinden geliştirilmiştir.
 
